@@ -55,11 +55,10 @@
 <li><b>El promedio general (4.3) esconde las regresiones.</b> Una categoría de dinero o seguridad no se promedia con el tono. Cada categoría crítica debe tener su propio umbral.</li>
 <li><b>Asimetría.</b> Para bloquear basta un P0 confirmado, y hay uno (C3) más otro probable (C1, ver S2). Para liberar hace falta evidencia de que no hay más, y esta evaluación no la da.</li>
 </ul>
-<p><b>Lo confiable:</b> el método de exactitud de montos, porque es una comparación exacta contra el backend y no una opinión (su cifra tiene el problema de abajo), y las 7 conversaciones con falla, que son hechos observados.</p>
+<p><b>Lo confiable:</b> el método de exactitud de montos, porque es una comparación exacta contra el backend y no una opinión, y las 7 conversaciones con falla, que son hechos observados.</p>
 <p><b>Lo no confiable:</b></p>
 <ul>
 <li><b>Muestra chica y 1 corrida.</b> Con 50 casos, 94% son 3 fallas y 96% son 2. Las diferencias entre v1 y v2 no son concluyentes, ni las malas ni las buenas. Y el modelo no responde igual cada vez: una corrida no mide eso.</li>
-<li><b>Los números no cuadran.</b> 99% y 85% de 50 conversaciones dan 49.5 y 42.5. O la unidad no es la conversación, o la nota está incompleta.</li>
 <li><b>El juez es el mismo modelo con el mismo prompt base que el bot.</b> Comparte sus puntos ciegos y tiende a aprobar su propio estilo. No se dice que se haya validado contra personas.</li>
 <li><b>"Flujos completados" puede premiar errores.</b> C1 termina "completado" con una operación que el backend rechazó.</li>
 </ul>
@@ -105,7 +104,7 @@
 <li><b>¿Se generó de verdad el link de $800 en C1?</b> ¿El link vence junto con la cotización, y la página de pago vuelve a validar monto y vigencia? De esto depende si C1 y C6 son daño real o promesas falsas.</li>
 <li><b>¿Hay red de seguridad?</b> ¿Existe salida gradual, vuelta a v1 y monitoreo en producción? ¿Hay alguna validación fuera del prompt? ¿Cuántas conversaciones hay al día, para traducir 6% de inexactitud en usuarios afectados?</li>
 <li><b>¿Cómo se cierran los huecos en las reglas?</b> ¿Qué idiomas se soportan? ¿Qué debe hacer el bot cuando vence la cotización? ¿El límite de $500 es solo del primer envío o de un periodo? ¿Qué cuenta como "dos ocasiones seguidas"? ¿En qué moneda se interpreta un monto sin símbolo?</li>
-<li>También: qué cambió en v2 además del prompt; si las 50 conversaciones son las mismas para v1 y v2 y cómo sale 99% de 50; si el juez se validó contra personas; y qué problema resuelve la v2 y cuánto cuesta no sacarla.</li>
+<li>También: qué cambió en v2 además del prompt; si las 50 conversaciones son las mismas para v1 y v2; si el juez se validó contra personas; y qué problema resuelve la v2 y cuánto cuesta no sacarla.</li>
 </ul>
 
 </body>
